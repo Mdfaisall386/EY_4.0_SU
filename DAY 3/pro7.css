@@ -1,0 +1,22 @@
+:root{
+    --main-color:blue;
+    body{
+    background-color: blue;
+    color: rgb(223, 42, 42);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    border-bottom: 3px solid blue
+}
+
+button{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+button:hover{
+    background-color: blue;
+}
